@@ -1,5 +1,5 @@
 AssetID,Owner,Vulnerability,AI_Mitigation_Plan
-SRV-001,alice@company.com,Missing MFA or Encryption,Implement and enforce multi-factor authentication (MFA) on SRV-001 for all privileged and administrative access without delay. Failure to remediate this critical control gap will result in immediate isolation of the asset until compliance is achieved.
-SRV-002,bob@company.com,Missing MFA or Encryption,"**Mitigation Strategy:**
+SRV-001,alice@company.com,Missing MFA or Encryption,"Immediately enable and enforce Multi-Factor Authentication (MFA) for all administrative and user accounts accessing SRV-001. Subsequently, conduct a review of all similar critical assets to ensure MFA implementation is standardized and compliant across the environment."
+SRV-002,bob@company.com,Missing MFA or Encryption,"**Mitigation Strategy for SRV-002:**
 
-Immediately implement multi-factor authentication (MFA) for all access to SRV-002 and enforce full disk encryption (FDE) to secure data at rest. Failure to address these critical vulnerabilities without delay will result in further escalation."
+Immediately implement multi-factor authentication (MFA) on SRV-002 to enforce strong access controls and reduce unauthorized access risk. Concurrently, mandate full disk encryption (FDE) and ensure all data-in-transit is encrypted to protect sensitive data both at rest and in motion."
