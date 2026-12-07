@@ -1,5 +1,3 @@
 AssetID,Owner,Vulnerability,AI_Mitigation_Plan
-SRV-001,alice@company.com,Missing MFA or Encryption,"Immediately enable and enforce Multi-Factor Authentication (MFA) for all administrative and user accounts accessing SRV-001. Subsequently, conduct a review of all similar critical assets to ensure MFA implementation is standardized and compliant across the environment."
-SRV-002,bob@company.com,Missing MFA or Encryption,"**Mitigation Strategy for SRV-002:**
-
-Immediately implement multi-factor authentication (MFA) on SRV-002 to enforce strong access controls and reduce unauthorized access risk. Concurrently, mandate full disk encryption (FDE) and ensure all data-in-transit is encrypted to protect sensitive data both at rest and in motion."
+SRV-001,alice@company.com,Missing MFA or Encryption,Mandatory Multi-Factor Authentication (MFA) must be immediately enforced for all administrative and user access on asset SRV-001 to resolve this critical compliance violation. Update the Identity and Access Management (IAM) configuration to enforce this policy within 24 hours.
+SRV-002,bob@company.com,Missing MFA or Encryption,"Enforce Multi-Factor Authentication (MFA) immediately across all administrative access points for SRV-002. Additionally, implement data-at-rest encryption to achieve compliance and mitigate unauthorized exposure risks."
